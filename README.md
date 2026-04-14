@@ -94,12 +94,6 @@ GhostPen-AI/
 
 ---
 
-## Author
-
-Sakshi
-B.Tech Final Year Project
-
----
 
 ## License
 
